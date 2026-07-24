@@ -1,0 +1,6 @@
+{
+  "name": "Smart Street Light Monitoring System",
+  "description": "Enterprise-grade IoT smart street light management, predictive maintenance, energy optimization, digital twin, and AI fault detection platform.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
